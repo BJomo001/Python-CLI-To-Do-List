@@ -28,7 +28,7 @@ def Mark_Task_Completed():
         print("⛔ No tasks available to mark as completed.")
         return
     try:
-        index = int(input("Enter the task number to mark as completed: ")) -1
+        index = int(input("🔀 Enter the task number to mark as completed: ")) -1
         if 0 <= index < len(My_tasks):
             My_tasks[index]["completed"] = True
             print("❝{}❞ has been marked as completed.".format(My_tasks[index]["My_task"]))
@@ -43,7 +43,7 @@ def Remove_Task():
         print("⛔ No tasks available to remove.")
         return
     try:
-        index = int(input("☰ Enter the task number to remove: ")) - 1
+        index = int(input("🔀 Enter the task number to remove: ")) - 1
         if 0 <= index < len(My_tasks):
             removed_task = My_tasks.pop(index)
             print("❝{}❞ has been removed from your task list.".format(removed_task["My_task"]))
@@ -68,4 +68,4 @@ while True:
         print("Exiting the program. Goodbye! 👋")
         break
     else:
-        print("🚨 Invalid choice. Please try again.")                
+        print("🚨 Invalid choice. Please try again🔄.")                

@@ -50,4 +50,22 @@ def Remove_Task():
         else:
             print("Invalid task number.")
     except ValueError:
-        print("Please enter a valid number.")           
+        print("Please enter a valid number.")   
+        
+while True:
+    Display_Options()
+    choice = input("Please enter your choice (1-5): ")
+    
+    if choice == '1':
+        Add_Task()
+    elif choice == '2':
+        View_Tasks()
+    elif choice == '3':
+        Mark_Task_Completed()
+    elif choice == '4':
+        Remove_Task()
+    elif choice == '5':
+        print("Exiting the application. Goodbye!")
+        break
+    else:
+        print("Invalid choice. Please try again.")                

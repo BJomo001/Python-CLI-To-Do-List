@@ -1,7 +1,7 @@
 My_tasks = []
 
 def Display_Options():
-    print("\n---Welcome to the To-Do List Application!---")
+    print("\n---Welcome to the To-Do List CLI Program!---")
     print("1. Add Task")
     print("2. View Tasks")
     print("3. Mark Task as Completed")

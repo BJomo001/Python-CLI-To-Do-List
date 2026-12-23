@@ -33,7 +33,7 @@ def Mark_Task_Completed():
             My_tasks[index]["completed"] = True
             print("❝{}❞ has been marked as completed.".format(My_tasks[index]["My_task"]))
         else:
-            print("🚨 Invalid task number.")
+            print("🚨 Invalid task number. Please try again🔄.")
     except ValueError:
         print("⚠️ Please enter a valid number.")     
 
@@ -48,7 +48,7 @@ def Remove_Task():
             removed_task = My_tasks.pop(index)
             print("❝{}❞ has been removed from your task list.".format(removed_task["My_task"]))
         else:
-            print("🚨 Invalid task number.")
+            print("🚨 Invalid task number. Please try again🔄.")
     except ValueError:
         print("⚠️ Please enter a valid number.")   
         

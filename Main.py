@@ -35,4 +35,19 @@ def Mark_Task_Completed():
         else:
             print("Invalid task number.")
     except ValueError:
-        print("Please enter a valid number.")        
+        print("Please enter a valid number.")     
+
+def Remove_Task():
+    View_Tasks()
+    if not My_tasks:
+        print("No tasks available to remove.")
+        return
+    try:
+        index = int(input("Enter the task number to remove: ")) - 1
+        if 0 <= index < len(My_tasks):
+            removed_task = My_tasks.pop(index)
+            print("{} has been removed from your task list.".format(removed_task["My_task"]))
+        else:
+            print("Invalid task number.")
+    except ValueError:
+        print("Please enter a valid number.")           

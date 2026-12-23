@@ -21,3 +21,18 @@ def View_Tasks():
     for index, task in enumerate(My_tasks, start=1):
         status = "✓" if task["completed"] else "✗"
         print("{}. [{}] {}".format(index, status, task["My_task"]))
+        
+def Mark_Task_Completed():
+    View_Tasks()
+    if not My_tasks:
+        print("No tasks available to mark as completed.")
+        return
+    try:
+        index = int(input("Enter the task number to mark as completed: ")) -1
+        if 0 <= index < len(My_tasks):
+            My_tasks[index]["completed"] = True
+            print("{} has been marked as completed.".format(My_tasks[index]["My_task"]))
+        else:
+            print("Invalid task number.")
+    except ValueError:
+        print("Please enter a valid number.")        
